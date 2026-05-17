@@ -5,7 +5,9 @@
 </p>
 
 
-This is the repo for the paper [WeedNet: A Foundation Model-Based Global-to-Local AI Approach for Real-Time Weed Species Identification and Classification](https://arxiv.org/pdf/2505.18930):
+This is the repo for the paper [WeedNet: A Foundation Model-Based Global-to-Local AI Approach for Real-Time Weed Species Identification and Classification](https://arxiv.org/pdf/2505.18930) 
+[![DOI](https://zenodo.org/badge/914486328.svg)](https://doi.org/10.5281/zenodo.20262487)
+
 ```
 @article{shen2025weednet,
   title={WeedNet: A Foundation Model-Based Global-to-Local AI Approach for Real-Time Weed Species Identification and Classification},
